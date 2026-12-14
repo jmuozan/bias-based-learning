@@ -2,7 +2,7 @@
 
 Els assajos destructius són els procediments empleats en l'enginyeria, la metal·lúrgia i la ciència de materials per a determinar les propietats mecàniques d'un material mitjançant l'aplicació d'esforços fins al seu trencament o deformació permanent. A diferència dels no destructius, els quals preserven la integritat del component, els destructius sacrifiquen la peça o proveta per a obtindre dades quantitatives i fiables sobre resistència, ductilitat, tenacitat, duresa i comportament davant càrregues estàtiques dinàmiques o cícliques. Són essencials pel disseny de components, selecció de materials, validació de tractaments i soldadures i el control de qualitat. Tots ells estan normalitzats per organismes internacionals. 
 
-## Finalitat dels assajos no destructius
+## Finalitat dels assajos destructius
 
 La finalitat és determinar amb precisió les propietats mecàniques d'un material per preveure el seu comportament en servei. Serveixen al disseny de components, puix que proporcionen valors de mòdul elàstic, resistència i mòdul amb els quals es dimensionen peces i estructures; a la selecció de materials, comparant alternatives per una aplicació; al control de qualitat, verificant que el material compleix la norma; a la validació de processos, com els tractaments tèrmics i termoquímics; a la investigació i desenvolupament, comprovant les propietats d'aliatges i nous materials i processos; a l'anàlisi de fallades, comprovant les condicions de trencament; i a la seguretat, evitant fallades catastròfiques. 
 

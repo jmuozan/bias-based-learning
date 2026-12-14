@@ -20,7 +20,7 @@ Les magnituds utilitzades per mesurar la pressió d'acord amb el SI són els Pas
 
 La producció de treball mecànic útil mitjançant la compressió es fonamenta en el principi físic determinat per la llei de gassos ideals (PxV = nxRxT). D'aquesta llei, s'extrauen tres lleis particulars.
 
-- Llei de Boyle-Mariotte: la qual representa la temperatura constant P1XV1 = P2xV2
+- Llei de Boyle-Mariotte: la qual representa la temperatura constant P1xV1 = P2xV2
 - Llei de Gay-Lussac: La qual represerntsa olum constant P/T = constant
 - Llei de Charles: La qual representa la pressió constant V/T = constant
 

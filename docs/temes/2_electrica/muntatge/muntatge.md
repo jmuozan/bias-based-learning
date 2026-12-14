@@ -53,7 +53,7 @@ Als elements mecànics i de fluids, les pressions de tarat, caudals, finals de c
 
 ## Proves i posada en marxa
 
-La posada en marxa es realitza per etapes, fent comprovacions abans de passar a la següent. Les comprovacions prèvies comprenen la revisió d'anclatges, presència i nivell de lubricants, neteja, retirada de ferramentes, embalatges i elements de transport, a més de la verificació de les proteccions.
+La posada en marxa es realitza per etapes, fent comprovacions abans de passar a la següent. Les comprovacions prèvies comprenen la revisió d'ancoratges, presència i nivell de lubricants, neteja, retirada de ferramentes, embalatges i elements de transport, a més de la verificació de les proteccions.
 
 A continuació, es realitzen les proves elèctriques, sense tensió i després la posada en tensió fent les seues comprovacions. Les proves funcionals en buit, verifiquen el funcionament de cada element per separat i de les seqüències, verificant el sentit del gir, recorreguts, finals de carrera, detectors, vibracions, sorolls...
 
